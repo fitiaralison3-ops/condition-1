@@ -1,0 +1,38 @@
+sanstitre  -  11.03.2026
+
+******************************************
+
+******************************************
+
+1   FONCTIONS_UTILISEES
+2   VARIABLES
+3     a EST_DU_TYPE NOMBRE
+4     b EST_DU_TYPE NOMBRE
+5   DEBUT_ALGORITHME
+6     AFFICHER "entrez le montant initial"
+7     LIRE a
+8     SI (a<100) ALORS
+9       DEBUT_SI
+10      AFFICHER "pas de remise"
+11      FIN_SI
+12      SINON
+13        DEBUT_SINON
+14        SI (100<=a ET a<500) ALORS
+15          DEBUT_SI
+16          AFFICHER "remise = 5%"
+17          AFFICHERCALCUL a-(a*0,05)
+18          b PREND_LA_VALEUR a-(a*0,05)
+19          FIN_SI
+20          SINON
+21            DEBUT_SINON
+22            SI (a<=500) ALORS
+23              DEBUT_SI
+24              AFFICHER "remise =10%"
+25              AFFICHERCALCUL a-(a*0,1)
+26              b PREND_LA_VALEUR a-(a*0,1)
+27              FIN_SI
+28            FIN_SINON
+29        AFFICHER b
+30        FIN_SINON
+31    
+32  FIN_ALGORITHME
